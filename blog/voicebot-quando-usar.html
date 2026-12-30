@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voicebot: quando usar e quando transferir para um atendente | ProjetIQ</title>
+<link rel="icon" href="/projetiq-site/favicon.ico" sizes="any">
+<link rel="icon" href="/projetiq-site/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/projetiq-site/apple-icon.png">
+<meta name="description" content="Quando usar voicebot no atendimento por telefone e quando transferir para uma pessoa: diferenças para a URA, gatilhos de transferência, testes práticos e regras de ligação do Decreto 13.135/2026.">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="ProjetIQ">
+<meta property="og:title" content="Voicebot: quando usar e quando transferir para um atendente | ProjetIQ">
+<meta property="og:description" content="Quando usar voicebot no atendimento por telefone e quando transferir para uma pessoa: diferenças para a URA, gatilhos de transferência, testes práticos e regras de ligação do Decreto 13.135/2026.">
+<meta property="og:url" content="https://www.projetiq.com.br/blog/voicebot-quando-usar">
+<meta property="og:image" content="https://cms.projetiq.com.br/wp-content/uploads/2026/04/psv8ypwsd-0-1024x576.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="576">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-12-01T15:09:16Z">
+<meta property="article:modified_time" content="2026-12-01T15:09:16Z">
+<meta name="theme-color" content="#F4EFE6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reenie+Beanie&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reenie+Beanie&display=swap"></noscript>
+<link rel="stylesheet" href="/projetiq-site/blog-dores/estilo.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.projetiq.com.br/#organization", "name": "ProjetIQ", "url": "https://www.projetiq.com.br", "logo": {"@type": "ImageObject", "url": "https://www.projetiq.com.br/projetiq-logo-horizontal.png"}, "telephone": "+55 11 5192-8178", "email": "contato.projetiq@gmail.com", "sameAs": ["https://www.linkedin.com/company/projetiq/", "https://www.instagram.com/projetiq/"]}, {"@type": "BlogPosting", "@id": "https://www.projetiq.com.br/blog/voicebot-quando-usar#artigo", "mainEntityOfPage": "https://www.projetiq.com.br/blog/voicebot-quando-usar", "headline": "Voicebot: quando usar e quando transferir para um atendente", "description": "Quando usar voicebot no atendimento por telefone e quando transferir para uma pessoa: diferenças para a URA, gatilhos de transferência, testes práticos e regras de ligação do Decreto 13.135/2026.", "datePublished": "2026-12-01T15:09:16Z", "dateModified": "2026-12-01T15:09:16Z", "inLanguage": "pt-BR", "wordCount": 1869, "author": {"@id": "https://www.projetiq.com.br/#organization"}, "publisher": {"@id": "https://www.projetiq.com.br/#organization"}, "image": "https://cms.projetiq.com.br/wp-content/uploads/2026/04/psv8ypwsd-0-1024x576.jpg", "articleSection": "Ferramentas e Tecnologia"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://www.projetiq.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.projetiq.com.br/blog"}, {"@type": "ListItem", "position": 3, "name": "Voicebot: quando usar e quando transferir para um atendente", "item": "https://www.projetiq.com.br/blog/voicebot-quando-usar"}]}]}</script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+<header class="topo faixa">
+  <a href="/projetiq-site/" aria-label="ProjetIQ, início"><svg class="logo" viewBox="0 0 1000 246" aria-hidden="true"><use href="/projetiq-site/blog-dores/logo.svg#l"/></svg></a>
+  <nav aria-label="Principal"><a href="/projetiq-site/#nos">Os nós</a><a href="/projetiq-site/#metodo">Como funciona</a><a href="/projetiq-site/#quem">Quem cuida</a><a href="/projetiq-site/#duvidas">Dúvidas</a><a href="/projetiq-site/blog">Blog</a><a class="botao" href="/projetiq-site/#conversa">Conversar</a></nav>
+</header>
+<main id="conteudo">
+<article class="artigo faixa"><div class="dentro">
+<nav class="trilha" aria-label="Você está em"><ol><li><a href="/projetiq-site/">Início</a></li><li><a href="/projetiq-site/blog">Blog</a></li></ol></nav>
+<header class="aTopo"><h1>Voicebot: quando usar e quando transferir para um atendente</h1><p class="bMeta">Equipe ProjetIQ, <time datetime="2026-12-01">1 de dezembro de 2026</time>. 9 min de leitura.</p></header>
+<div class="aCorpo">
+<aside class="aLado"><div><svg class="fio" data-forma="bastao" data-modo="leitura" aria-hidden="true"><path/><path/></svg><nav aria-label="Neste artigo"><strong>Neste artigo</strong><ul><li><a href="#ura-voicebot-e-gravacao-a-diferenca">URA, voicebot e gravação: a diferença</a></li><li><a href="#quando-usar-um-voicebot">Quando usar um voicebot</a></li><li><a href="#quando-transferir-para-uma-pessoa">Quando transferir para uma pessoa</a></li><li><a href="#o-que-testar-antes-de-ligar-o-voicebot-ao-publico">O que testar antes de ligar o voicebot ao público</a></li><li><a href="#regras-de-ligacao-previstas-no-decreto-13-135-2026">Regras de ligação previstas no Decreto 13.135/2026</a></li><li><a href="#protecao-de-dados-e-voz">Proteção de dados e voz</a></li><li><a href="#dados-de-pesquisa-sobre-o-uso-de-ia-por-voz">Dados de pesquisa sobre o uso de IA por voz</a></li><li><a href="#metricas-do-voicebot">Métricas do voicebot</a></li><li><a href="#erros-comuns">Erros comuns</a></li><li><a href="#como-comecar">Como começar</a></li><li><a href="#roteiro-de-piloto-em-quatro-semanas">Roteiro de piloto em quatro semanas</a></li><li><a href="#perguntas-frequentes">Perguntas frequentes</a></li><li><a href="#quer-definir-quais-motivos-devem-ir-para-voz-automatizada-e-quais-devem-ir-para-uma-pessoa">Quer definir quais motivos devem ir para voz automatizada e quais devem ir para uma pessoa?</a></li></ul></nav></div></aside>
+<div class="texto" id="texto">
+<figure class="capa"><img src="https://cms.projetiq.com.br/wp-content/uploads/2026/04/psv8ypwsd-0-1024x576.jpg" alt="operação sem estrutura" width="1024" height="576" decoding="async" fetchpriority="high"></figure>
+
+<p>Um voicebot é um sistema de atendimento por voz que entende a fala do cliente, interpreta o pedido e responde ou executa uma ação. Ele é útil para motivos simples, de alto volume e com regra clara, como consultar um status ou confirmar um agendamento. Deve transferir para uma pessoa sempre que o assunto for complexo, emocional, financeiro de risco ou quando o cliente pedir. A decisão não é entre usar ou não usar voz automatizada, e sim entre quais motivos ela atende e como a saída para o atendente funciona.</p>
+<p>Este artigo explica a diferença entre URA, voicebot e gravação, mostra quando cada um faz sentido, lista os pontos práticos que definem a qualidade da experiência e descreve as regras de ligação previstas no Decreto 13.135/2026. Para o uso de IA no atendimento de forma mais ampla, veja <a href="/projetiq-site/blog/chatbot-com-ia">chatbot com IA: o que é e quando vale a pena usar</a>.</p>
+<h2 id="ura-voicebot-e-gravacao-a-diferenca">URA, voicebot e gravação: a diferença</h2>
+<p>Três formas de atendimento por telefone são confundidas com frequência.</p>
+<ul>
+<li><strong>URA (unidade de resposta audível)</strong> é o menu por tecla: “digite 2 para segunda via”. O cliente escolhe opções pré-definidas. É previsível e barata, mas pouco flexível.</li>
+<li><strong>Voicebot</strong> entende frases livres, como “quero mudar o horário da minha consulta de quinta”. Ele usa reconhecimento de fala e interpretação de linguagem para identificar o motivo.</li>
+<li><strong>Gravação</strong> é uma mensagem fixa, sem interação, usada para informar horários ou avisos. Não atende o cliente de fato.</li>
+</ul>
+<p>Um voicebot não é melhor que uma URA em todos os casos. Para um menu com três opções claras, a URA pode ser a escolha mais simples e confiável. O voicebot ganha quando o cliente fala de forma natural e a variedade de pedidos é grande demais para o menu.</p>
+<h2 id="quando-usar-um-voicebot">Quando usar um voicebot</h2>
+<p>A tabela abaixo ajuda a decidir motivo a motivo. Use-a como roteiro de discussão, e não como regra fixa.</p>
+<figure><div class="tab"><table>
+<thead>
+<tr><th>Motivo de contato</th><th>Indicação</th><th>Motivo da indicação</th></tr>
+</thead>
+<tbody>
+<tr><td>Consulta de status de pedido ou agendamento</td><td>Voicebot, com saída para pessoa</td><td>Resposta de consulta, com regra clara e alto volume</td></tr>
+<tr><td>Confirmação de agendamento</td><td>Voicebot ou URA</td><td>Pergunta fechada, com resposta sim ou não</td></tr>
+<tr><td>Segunda via de boleto ou documento</td><td>Voicebot, com validação de identidade</td><td>Processo padronizado, desde que a validação seja segura</td></tr>
+<tr><td>Reclamação com dano ou cobrança contestada</td><td>Atendente humano</td><td>Exige julgamento, negociação e registro cuidadoso</td></tr>
+<tr><td>Cancelamento de serviço</td><td>Atendente humano, com possibilidade de cancelamento pelo mesmo canal</td><td>Risco de retenção indevida e exigências regulatórias</td></tr>
+<tr><td>Emergência ou assunto de saúde</td><td>Atendente humano imediato</td><td>Risco ao cliente e restrições de uso de canal</td></tr>
+</tbody>
+</table></div></figure>
+<h2 id="quando-transferir-para-uma-pessoa">Quando transferir para uma pessoa</h2>
+<p>A transferência é o ponto mais sensível de um voicebot. Defina os gatilhos antes de configurar o sistema:</p>
+<ul>
+<li>O cliente pede para falar com uma pessoa, em qualquer momento da ligação.</li>
+<li>O sistema não entendeu o pedido após duas tentativas.</li>
+<li>O assunto está na lista de temas proibidos para a automação.</li>
+<li>Há sinal de irritação, como tom alto, repetição ou palavras de reclamação.</li>
+<li>A solução exige decisão sobre exceção, valor ou direito do cliente.</li>
+<li>Há risco financeiro, de saúde ou de segurança envolvido.</li>
+</ul>
+<p>Quando a transferência acontece, o atendente precisa receber o contexto: o motivo identificado, o que já foi dito e o que o cliente tentou. Repetir perguntas é uma das formas mais rápidas de gerar reclamação.</p>
+<h2 id="o-que-testar-antes-de-ligar-o-voicebot-ao-publico">O que testar antes de ligar o voicebot ao público</h2>
+<p>A experiência por voz depende de detalhes técnicos e humanos que aparecem só no uso real. Teste cinco pontos com clientes reais, em horários diferentes:</p>
+<ol>
+<li><strong>Latência.</strong> Quanto tempo o sistema leva para responder. Pausas longas dão a impressão de travamento e fazem o cliente falar por cima.</li>
+<li><strong>Sotaque e variedade de fala.</strong> Teste com diferentes regiões do Brasil, idades e modos de falar. Um reconhecimento que funciona bem para uma voz pode falhar para outra.</li>
+<li><strong>Ruído.</strong> Teste em ambientes com barulho de rua, de carro e de casa com TV ligada. Defina o que acontece quando o sistema não entende.</li>
+<li><strong>Interrupção.</strong> Verifique se o cliente consegue interromper o sistema, como faria com uma pessoa.</li>
+<li><strong>Saída.</strong> Teste se a transferência funciona em todos os momentos da chamada e se o atendente recebe o contexto.</li>
+</ol>
+<p>Meça esses pontos com amostra de chamadas reais, e não apenas com a demonstração do fornecedor. Anote as falhas por tipo e corrija a regra antes de ampliar o público.</p>
+<h2 id="regras-de-ligacao-previstas-no-decreto-13-135-2026">Regras de ligação previstas no Decreto 13.135/2026</h2>
+<p>O <a href="https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13135.htm" rel="noopener" target="_blank">Decreto 13.135</a>, de 9 de outubro de 2026, publicado no Diário Oficial da União em 13 de outubro de 2026, substituiu o Decreto 11.034/2022 e trata do atendimento ao consumidor. Ele entra em vigor 20 dias após a publicação. Segundo o Ministério da Justiça, algumas regras de chamadas merecem atenção:</p>
+<ul>
+<li>Pelo menos 80% das ligações devem ser atendidas por uma pessoa em até 20 segundos. Se a espera for maior, ela não pode passar de 5 minutos.</li>
+<li>Se a chamada cair, a empresa deve retornar em até 5 minutos.</li>
+<li>O atendimento humano por telefone deve estar disponível das 8h às 20h, todos os dias, e a automação não pode bloquear esse acesso nesse horário.</li>
+<li>Não é permitido condicionar o início ou a transferência do atendimento ao fornecimento de CPF ou número de contrato.</li>
+<li>As ligações e mensagens devem ser guardadas por pelo menos 90 dias.</li>
+</ul>
+<p>Essas regras se aplicam, em regra, a fornecedores regulados pelo governo federal e a serviços financeiros supervisionados pelo Banco Central. Clínicas, em geral, estão fora desse escopo, mas planos de saúde regulados pela ANS podem estar dentro. Antes de configurar o voicebot, confirme com o responsável jurídico se a sua operação se enquadra.</p>
+<h2 id="protecao-de-dados-e-voz">Proteção de dados e voz</h2>
+<p>A voz pode ser dado pessoal, e a gravação de chamadas precisa de regra clara. Se a voz for usada para identificar a pessoa, como em autenticação por biometria vocal, ela é dado biométrico e entra na categoria de dado sensível pela Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018), no artigo 5º, inciso II. Nesse caso, a base legal e a finalidade precisam estar bem definidas.</p>
+<p>Mesmo sem biometria, informe o cliente de que a chamada pode ser gravada e para qual finalidade. Defina por quanto tempo a gravação fica guardada e quem pode ouvi-la. Esses pontos também valem para a empresa que contrata o fornecedor, que responde como controladora pela finalidade do tratamento.</p>
+<h2 id="dados-de-pesquisa-sobre-o-uso-de-ia-por-voz">Dados de pesquisa sobre o uso de IA por voz</h2>
+<p>Alguns levantamentos merecem atenção, com a ressalva de que são pesquisas de mercado e não medições da sua operação. Um levantamento da Qualtrics, Consumer Experience Trends 2026, indica que cerca de um em cada cinco consumidores que usaram IA no atendimento não percebeu benefício, e que cerca de metade teme que a IA bloqueie o contato com uma pessoa. Uma pesquisa da Gartner de 2024, com 5.728 clientes, registrou que a principal preocupação dos consumidores era não conseguir chegar a uma pessoa. Esses dados reforçam a importância da saída humana fácil.</p>
+<h2 id="metricas-do-voicebot">Métricas do voicebot</h2>
+<ul>
+<li><strong>Taxa de resolução sem transferência</strong>, por motivo.</li>
+<li><strong>Taxa de transferência</strong>, com o gatilho que a causou.</li>
+<li><strong>Tempo de espera até o atendimento humano</strong>, comparado ao limite definido.</li>
+<li><strong>Taxa de desligamento</strong> durante o menu ou a conversa, que mostra abandono.</li>
+<li><strong>Recontato em 48 horas</strong>, para medir se o problema foi resolvido.</li>
+<li><strong>Satisfação</strong>, com pesquisa curta ao final da chamada.</li>
+</ul>
+<h2 id="erros-comuns">Erros comuns</h2>
+<ul>
+<li>Usar voicebot para motivos de alta complexidade, só para reduzir custo.</li>
+<li>Não ter saída para pessoa, ou ter saída que leva a um menu sem fim.</li>
+<li>Pedir CPF ou número de contrato antes de qualquer ajuda.</li>
+<li>Testar só com a equipe interna, que fala de forma previsível.</li>
+<li>Não informar sobre a gravação.</li>
+</ul>
+<h2 id="como-comecar">Como começar</h2>
+<p>Escolha um motivo de alto volume e baixa complexidade. Registre a linha de base do tempo de espera, da taxa de transferência e da satisfação. Ative o voicebot para uma parcela das chamadas, com a saída para atendente disponível o tempo todo. Revise gravações e transferências nas primeiras semanas, ajuste a regra e só depois amplie. Para o passo a passo do piloto, veja o roteiro acima. Se a dúvida for sobre atender fora do horário comercial, compare com <a href="/projetiq-site/blog/atendimento-24-horas-com-ia">atendimento 24 horas com IA: o que automatizar e quando passar para uma pessoa</a> e acompanhe os resultados com o <a href="/projetiq-site/blog/indicadores-atendimento-painel-minimo">painel mínimo de indicadores de atendimento</a>.</p>
+<h2 id="roteiro-de-piloto-em-quatro-semanas">Roteiro de piloto em quatro semanas</h2>
+<p>Um piloto gera dados reais e limita o risco de uma ativação ampla. Use o roteiro abaixo como ponto de partida e ajuste ao volume da sua operação.</p>
+<figure><div class="tab"><table>
+<thead>
+<tr><th>Semana</th><th>Atividade</th><th>Critério para avançar</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>Registrar a linha de base e configurar o motivo escolhido, com transferência para atendente em todas as etapas</td><td>Transferência funcionando e atendente recebendo o contexto</td></tr>
+<tr><td>2</td><td>Ativar para uma fração pequena das chamadas do motivo e ouvir todas as transferências</td><td>Nenhuma falha grave sem correção registrada</td></tr>
+<tr><td>3</td><td>Ajustar o vocabulário de reconhecimento e as respostas com base nas falhas anotadas</td><td>Queda nas falhas mais frequentes em relação à semana anterior</td></tr>
+<tr><td>4</td><td>Comparar resolução, transferência, abandono e recontato com a linha de base</td><td>Decisão registrada: ampliar, ajustar ou encerrar</td></tr>
+</tbody>
+</table></div></figure>
+<p>Durante o piloto, mantenha um responsável que ouça as chamadas gravadas e classifique as falhas por tipo: não entendeu a fala, entendeu errado, não tinha a informação ou não transferiu quando devia. Cada tipo tem uma correção diferente. Falhas de reconhecimento costumam pedir ajuste de vocabulário; falhas de transferência pedem revisão dos gatilhos.</p>
+<p>Não amplie o piloto por pressão de prazo. Se a equipe ainda não consegue ouvir as chamadas com regularidade, a operação não tem controle suficiente para um volume maior.</p>
+<h2 id="perguntas-frequentes">Perguntas frequentes</h2>
+<h3 id="qual-a-diferenca-entre-voicebot-e-ura">Qual a diferença entre voicebot e URA?</h3>
+<p>A URA trabalha com menu de teclas, e o cliente escolhe opções fixas. O voicebot entende frases livres e interpreta o pedido. A URA é mais simples e previsível, o voicebot é mais flexível e exige testes de reconhecimento de fala.</p>
+<h3 id="o-voicebot-pode-substituir-a-central-de-atendimento">O voicebot pode substituir a central de atendimento?</h3>
+<p>Não deve, para motivos complexos ou sensíveis. Ele funciona melhor como primeira etapa, com transferência para pessoas nos casos que exigem julgamento.</p>
+<h3 id="o-cliente-precisa-ser-avisado-de-que-esta-falando-com-uma-maquina">O cliente precisa ser avisado de que está falando com uma máquina?</h3>
+<p>Sim, na prática. A transparência evita frustração e reduz a percepção de que a empresa esconde o atendimento humano. Informe logo no início da chamada.</p>
+<h3 id="preciso-informar-que-a-ligacao-e-gravada">Preciso informar que a ligação é gravada?</h3>
+<p>Sim. Informe a gravação e a finalidade, e defina o prazo de guarda. Gravações devem ser mantidas por pelo menos 90 dias quando a regra do decreto se aplicar à sua operação.</p>
+<h3 id="como-saber-se-o-voicebot-esta-funcionando">Como saber se o voicebot está funcionando?</h3>
+<p>Acompanhe a taxa de resolução sem transferência, o tempo de espera até um atendente, o abandono e o recontato. Esses números mostram se o sistema resolve ou apenas desvia a chamada.</p>
+<h2 id="quer-definir-quais-motivos-devem-ir-para-voz-automatizada-e-quais-devem-ir-para-uma-pessoa">Quer definir quais motivos devem ir para voz automatizada e quais devem ir para uma pessoa?</h2>
+<p>A Projetiq atua em diagnóstico operacional, estruturação de processos e acompanhamento da execução. Não vendemos telefonia, PABX, discador ou voicebot, e nosso atendimento é feito por pessoas. Podemos ajudar a sua empresa a mapear os motivos de ligação, definir os gatilhos de transferência e montar o painel de indicadores, para que a escolha da tecnologia seja feita com critério. Fale com a equipe pela <a href="/projetiq-site/contato">página de contato</a> ou veja nossos <a href="/projetiq-site/servicos">serviços</a>.</p>
+
+</div></div></div></article>
+<section class="aLeia faixa"><div class="dentro"><h2>Continue por aqui</h2><ul class="bLista"><li><h3><a href="/projetiq-site/blog/chatbot-com-ia">Chatbot com IA: o que é, como funciona e quando vale a pena usar</a></h3><p>Chatbot com IA entende o que o cliente escreve e responde com base nas regras e nos dados da empresa. Veja quando ele compensa, quais riscos assumir e quem cuida da operação.</p><small>10 min de leitura</small></li><li><h3><a href="/projetiq-site/blog/softphone-o-que-e-como-usar">Softphone: o que é, como funciona e como usar na empresa</a></h3><p>Softphone é o aplicativo que transforma computador ou celular em telefone conectado à central. Veja como funciona, critérios de escolha, configuração, problemas comuns e como preparar a equipe.</p><small>9 min de leitura</small></li><li><h3><a href="/projetiq-site/blog/analise-de-causa-raiz-melhoria">Como usar análise de causa raiz em metodologia de melhoria</a></h3><p>Aprenda a usar a análise de causa raiz na prática: técnicas, passo a passo e erros comuns. Resolva problemas de vez, não apenas os sintomas.</p><small>5 min de leitura</small></li><li><h3><a href="/projetiq-site/blog/lean-canvas-inovacao-interna">Como usar Lean Canvas em projetos de inovação interna</a></h3><p>Aprenda a usar o Lean Canvas para tirar projetos de inovação interna do papel com clareza, foco e validação rápida. Veja o passo a passo prático.</p><small>5 min de leitura</small></li></ul></div></section>
+<section class="bFim cor faixa"><div class="dentro">
+  <h2>Onde está o nó da sua operação?</h2>
+  <div><p>São nove perguntas sobre o dia a dia da empresa. No fim, você vê qual nó está mais apertado e por onde começar.</p>
+  <div class="acoes"><a class="botao" href="/projetiq-site/#diagnostico">Descobrir onde está o meu nó</a><a class="elo" href="https://wa.me/551151928178?text=Oi!%20Vi%20o%20site%20da%20ProjetIQ%20e%20quero%20conversar%20sobre%20a%20minha%20opera%C3%A7%C3%A3o." target="_blank" rel="noopener">Conversar no WhatsApp</a></div></div>
+</div></section>
+</main>
+<footer class="faixa escuro"><div class="dentro">
+  <svg class="logo" viewBox="0 0 1000 246" aria-hidden="true"><use href="/projetiq-site/blog-dores/logo.svg#l"/></svg>
+  <ul>
+    <li><a href="/projetiq-site/sobre">Sobre</a></li>
+    <li><a href="/projetiq-site/servicos">Serviços</a></li>
+    <li><a href="/projetiq-site/metodologia">Metodologia</a></li>
+    <li><a href="/projetiq-site/blog">Blog</a></li>
+    <li><a href="/projetiq-site/contato">Contato</a></li>
+    
+    <li><a href="tel:+551151928178">+55 11 5192-8178</a></li>
+    <li><a href="mailto:contato.projetiq@gmail.com">contato.projetiq@gmail.com</a></li>
+    <li><a href="https://www.linkedin.com/company/projetiq/" target="_blank" rel="noopener">LinkedIn</a></li>
+    <li><a href="https://www.instagram.com/projetiq/" target="_blank" rel="noopener">Instagram</a></li>
+    <li><a href="/projetiq-site/politica-de-privacidade">Privacidade</a></li>
+    <li><a href="/projetiq-site/termos-de-uso">Termos de uso</a></li>
+  </ul>
+</div></footer>
+<script src="/projetiq-site/blog-dores/blog.js"></script>
+</body>
+</html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Integrar WhatsApp e CRM: o que sincronizar para não duplicar cliente</title>
+<link rel="icon" href="/projetiq-site/favicon.ico" sizes="any">
+<link rel="icon" href="/projetiq-site/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/projetiq-site/apple-icon.png">
+<meta name="description" content="Como integrar WhatsApp e CRM sem criar cadastros duplicados: o que sincronizar, webhook ou API, a regra para reconhecer o mesmo cliente e os cuidados de LGPD.">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="ProjetIQ">
+<meta property="og:title" content="Integrar WhatsApp e CRM: o que sincronizar para não duplicar cliente">
+<meta property="og:description" content="Como integrar WhatsApp e CRM sem criar cadastros duplicados: o que sincronizar, webhook ou API, a regra para reconhecer o mesmo cliente e os cuidados de LGPD.">
+<meta property="og:url" content="https://www.projetiq.com.br/blog/integrar-whatsapp-e-crm-o-que-sincronizar-para-nao-duplicar-cliente">
+<meta property="og:image" content="https://cms.projetiq.com.br/wp-content/uploads/2026/04/evei7mocsmw-1024x683.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="683">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-12-01T15:29:53Z">
+<meta property="article:modified_time" content="2026-12-01T15:29:53Z">
+<meta name="theme-color" content="#F4EFE6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reenie+Beanie&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reenie+Beanie&display=swap"></noscript>
+<link rel="stylesheet" href="/projetiq-site/blog-dores/estilo.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.projetiq.com.br/#organization", "name": "ProjetIQ", "url": "https://www.projetiq.com.br", "logo": {"@type": "ImageObject", "url": "https://www.projetiq.com.br/projetiq-logo-horizontal.png"}, "telephone": "+55 11 5192-8178", "email": "contato.projetiq@gmail.com", "sameAs": ["https://www.linkedin.com/company/projetiq/", "https://www.instagram.com/projetiq/"]}, {"@type": "BlogPosting", "@id": "https://www.projetiq.com.br/blog/integrar-whatsapp-e-crm-o-que-sincronizar-para-nao-duplicar-cliente#artigo", "mainEntityOfPage": "https://www.projetiq.com.br/blog/integrar-whatsapp-e-crm-o-que-sincronizar-para-nao-duplicar-cliente", "headline": "Integrar WhatsApp e CRM: o que sincronizar para não duplicar cliente", "description": "Como integrar WhatsApp e CRM sem criar cadastros duplicados: o que sincronizar, webhook ou API, a regra para reconhecer o mesmo cliente e os cuidados de LGPD.", "datePublished": "2026-12-01T15:29:53Z", "dateModified": "2026-12-01T15:29:53Z", "inLanguage": "pt-BR", "wordCount": 2847, "author": {"@id": "https://www.projetiq.com.br/#organization"}, "publisher": {"@id": "https://www.projetiq.com.br/#organization"}, "image": "https://cms.projetiq.com.br/wp-content/uploads/2026/04/evei7mocsmw-1024x683.jpg", "articleSection": "Ferramentas e Tecnologia"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://www.projetiq.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.projetiq.com.br/blog"}, {"@type": "ListItem", "position": 3, "name": "Integrar WhatsApp e CRM: o que sincronizar para não duplicar cliente", "item": "https://www.projetiq.com.br/blog/integrar-whatsapp-e-crm-o-que-sincronizar-para-nao-duplicar-cliente"}]}]}</script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+<header class="topo faixa">
+  <a href="/projetiq-site/" aria-label="ProjetIQ, início"><svg class="logo" viewBox="0 0 1000 246" aria-hidden="true"><use href="/projetiq-site/blog-dores/logo.svg#l"/></svg></a>
+  <nav aria-label="Principal"><a href="/projetiq-site/#nos">Os nós</a><a href="/projetiq-site/#metodo">Como funciona</a><a href="/projetiq-site/#quem">Quem cuida</a><a href="/projetiq-site/#duvidas">Dúvidas</a><a href="/projetiq-site/blog">Blog</a><a class="botao" href="/projetiq-site/#conversa">Conversar</a></nav>
+</header>
+<main id="conteudo">
+<article class="artigo faixa"><div class="dentro">
+<nav class="trilha" aria-label="Você está em"><ol><li><a href="/projetiq-site/">Início</a></li><li><a href="/projetiq-site/blog">Blog</a></li></ol></nav>
+<header class="aTopo"><h1>Integrar WhatsApp e CRM: o que sincronizar para não duplicar cliente</h1><p class="bMeta">Equipe ProjetIQ, <time datetime="2026-12-01">1 de dezembro de 2026</time>. 14 min de leitura.</p></header>
+<div class="aCorpo">
+<aside class="aLado"><div><svg class="fio" data-forma="bastao" data-modo="leitura" aria-hidden="true"><path/><path/></svg><nav aria-label="Neste artigo"><strong>Neste artigo</strong><ul><li><a href="#por-que-integrar-whatsapp-e-crm">Por que integrar WhatsApp e CRM</a></li><li><a href="#o-que-sincronizar-entre-whatsapp-e-crm">O que sincronizar entre WhatsApp e CRM</a></li><li><a href="#o-que-nao-levar-do-whatsapp-para-o-crm">O que não levar do WhatsApp para o CRM</a></li><li><a href="#webhook-ou-api-qual-usar-em-cada-evento">Webhook ou API: qual usar em cada evento</a></li><li><a href="#como-identificar-a-mesma-pessoa-nos-dois-sistemas">Como identificar a mesma pessoa nos dois sistemas</a></li><li><a href="#os-erros-que-duplicam-cadastro">Os erros que duplicam cadastro</a></li><li><a href="#cuidados-de-lgpd-ao-levar-conversas-para-o-crm">Cuidados de LGPD ao levar conversas para o CRM</a></li><li><a href="#sete-etapas-para-integrar-whatsapp-e-crm-sem-criar-duplicatas">Sete etapas para integrar WhatsApp e CRM sem criar duplicatas</a></li><li><a href="#responsavel-e-rotina-depois-da-integracao">Responsável e rotina depois da integração</a></li><li><a href="#metricas-para-acompanhar-a-integracao">Métricas para acompanhar a integração</a></li><li><a href="#checklist-antes-de-ligar-a-integracao">Checklist antes de ligar a integração</a></li><li><a href="#perguntas-frequentes">Perguntas frequentes</a></li><li><a href="#quer-integrar-o-atendimento-ao-comercial-com-metodo">Quer integrar o atendimento ao comercial com método?</a></li></ul></nav></div></aside>
+<div class="texto" id="texto">
+<figure class="capa"><img src="https://cms.projetiq.com.br/wp-content/uploads/2026/04/evei7mocsmw-1024x683.jpg" alt="person using macbook pro on black table" width="1024" height="683" decoding="async" fetchpriority="high"></figure>
+
+<p>Integrar WhatsApp e CRM sem duplicar cliente começa com três decisões tomadas antes de qualquer conexão: quais dados cruzam de um sistema para o outro, qual caminho técnico cada evento percorre e de que forma a integração reconhece que duas conversas pertencem à mesma pessoa. Na maioria dos casos, bastam o contato, um resumo, o protocolo, a etapa do funil e o responsável. Antes de criar um cadastro, procure o existente, e padronize o celular nos dois lados.</p>
+<p>Este texto não ensina a configurar a API. A proposta é discutir a camada de decisão: o que chega ao CRM, o que fica de fora por privacidade, como montar a regra de identidade e como validar em um piloto que a integração não gera cópias. A Projetiq estrutura o processo comercial e de atendimento que a integração vai apoiar. A plataforma e o conector ficam a critério do cliente, e a Projetiq compara fornecedores com base nas regras descritas aqui.</p>
+<h2 id="por-que-integrar-whatsapp-e-crm">Por que integrar WhatsApp e CRM</h2>
+<p>Faz sentido integrar quando a cópia manual já não dá conta. Com poucas conversas por dia, alguém passa o resumo para o CRM no fim do expediente. Com volume maior, a pessoa passa a registrar o que foi fechado e deixa de lado o que ficou pendente. O CRM acaba mostrando apenas negócios ganhos, e um pedido de proposta feito numa quinta-feira pode simplesmente desaparecer.</p>
+<p>Ao integrar, o registro deixa de depender da memória de quem atendeu. O histórico passa a aparecer no cadastro do cliente, e qualquer colega que assumir a conversa sabe o que foi acertado. O prejuízo dessa ausência não aparece em nenhuma fatura de software. Ele se manifesta em propostas enviadas duas vezes, descontos concedidos por dois vendedores e clientes que param de responder porque ninguém voltou a procurá-los.</p>
+<p>Antes de partir para a integração, verifique se o canal já está organizado. Quando o WhatsApp ainda funciona no aparelho pessoal de um colaborador, a conexão liga um canal sem responsável ao CRM. Veja primeiro o artigo sobre <a href="/projetiq-site/blog/como-estruturar-whatsapp-corporativo">como estruturar o WhatsApp corporativo</a>, que aponta a ordem certa de organização.</p>
+<h2 id="o-que-sincronizar-entre-whatsapp-e-crm">O que sincronizar entre WhatsApp e CRM</h2>
+<p>São cinco blocos de informação. Juntos, eles permitem entender a relação com o cliente sem abrir a conversa, e formam um conjunto curto o bastante para o CRM continuar legível.</p>
+<ul>
+<li><strong>Contato:</strong> nome, celular padronizado e, em vendas B2B, a empresa onde a pessoa trabalha. Ele é a base de tudo: com um contato duplicado, nenhum outro campo se sustenta.</li>
+<li><strong>Resumo da conversa:</strong> data, motivo, desfecho e um link para o atendimento completo na plataforma. O CRM registra o que aconteceu; o conteúdo integral permanece no sistema de origem.</li>
+<li><strong>Protocolo:</strong> o código que acompanha a demanda do começo ao fim. Com ele, a mensagem de hoje se conecta à ligação de ontem, e ninguém abre três chamados para o mesmo pedido.</li>
+<li><strong>Estágio do funil:</strong> a fase comercial, ajustada conforme o que foi tratado na conversa. Se uma proposta sai pelo WhatsApp, o negócio precisa avançar no CRM, ou o painel passa a mostrar algo que não corresponde à realidade.</li>
+<li><strong>Dono:</strong> a pessoa que cuida da conta ou do negócio. Quando o cliente volta a falar, a conversa deve ir para quem já acompanha o caso, e não para a primeira pessoa livre na fila.</li>
+</ul>
+<p>A sequência de implantação também pesa. Primeiro vêm contato e dono, pois os demais campos precisam deles para fazer sentido. Depois entram estágio e protocolo, e por último o resumo, quando a base já estiver consistente.</p>
+<p>Atenção especial ao dono: frases como “vou checar e volto” deixam a promessa sem data. Se a conversa depende de um retorno, crie uma tarefa com responsável e prazo, no CRM ou na ferramenta de tarefas que a equipe já usa.</p>
+<h2 id="o-que-nao-levar-do-whatsapp-para-o-crm">O que não levar do WhatsApp para o CRM</h2>
+<p>Evite levar a conversa completa, com cada mensagem, além de áudios, fotos e arquivos anexados. Esse volume sobrecarrega o CRM, ninguém consulta aquilo depois e um novo sistema passa a guardar dado pessoal sem necessidade. No CRM basta o resumo com o link; o material original continua na plataforma de atendimento.</p>
+<p>Muitas equipes começam pela opção de enviar tudo, por achar que é a mais prudente. Poucos meses depois, o cadastro de um cliente reúne dezenas de linhas com “tudo bem”, “obrigado” e figurinhas, e o vendedor precisa perguntar a colegas o que ficou combinado. Imagine um cliente de móveis cujo cadastro passa a ter mais de duzentas linhas em poucos meses, quase todas sem valor para a venda.</p>
+<figure><div class="tab"><table>
+<thead>
+<tr><th>Tipo de dado</th><th>Levar para o CRM?</th><th>Motivo</th></tr>
+</thead>
+<tbody>
+<tr><td>Mensagem a mensagem</td><td>Não</td><td>Lota a linha do tempo. Um único resumo por atendimento, com motivo e resultado, comunica mais em menos linhas.</td></tr>
+<tr><td>Anexos, comprovantes e áudios</td><td>Somente o link</td><td>Duplicar o arquivo multiplica o armazenamento e os pontos de exposição.</td></tr>
+<tr><td>Dado sensível sem uso comercial</td><td>Não</td><td>Informações de saúde, por exemplo, são dados sensíveis conforme o artigo 5º da LGPD. Sem necessidade comercial, não sobem.</td></tr>
+<tr><td>Status de entrega e leitura</td><td>Não</td><td>Interessa ao atendimento, não ao pipeline. No CRM, vale saber apenas se o cliente respondeu e em que momento.</td></tr>
+</tbody>
+</table></div></figure>
+<p>Quanto menos dado circula, menor o risco. Com o conteúdo decidido, resta escolher o caminho técnico.</p>
+<h2 id="webhook-ou-api-qual-usar-em-cada-evento">Webhook ou API: qual usar em cada evento</h2>
+<p>Em geral, a solução combina os dois recursos. O webhook é uma notificação enviada automaticamente quando um evento ocorre, como a chegada de uma mensagem. A API é uma requisição que o seu sistema faz para ler ou gravar informação em outro sistema, no instante em que precisa dela.</p>
+<p>Veja um fluxo típico: a plataforma de atendimento recebe a mensagem e envia um webhook ao CRM com o contato e o tipo de evento. Imagine agora que o atendente precisa saber o histórico de compras antes de responder. Nesse momento, a plataforma faz uma consulta à API do CRM e mostra o resultado na própria tela de atendimento.</p>
+<ul>
+<li><strong>Webhook:</strong> chega em tempo real, sem que o CRM precise consultar a cada instante. Em compensação, o receptor precisa estar disponível e reconhecer avisos já tratados.</li>
+<li><strong>API:</strong> oferece controle sobre o que é lido ou gravado e em que momento. Em contrapartida, pede credenciais, atenção ao limite de requisições do CRM e alguém responsável por manter o código.</li>
+</ul>
+<p>As mensagens do WhatsApp chegam pela WhatsApp Business Platform, mantida pela Meta. Revise na documentação de webhooks como a plataforma reenvia avisos sem confirmação, já que isso define a chance de receber o mesmo aviso mais de uma vez, tema da seção sobre erros. A divisão de eventos entre webhook e API precisa nascer do seu processo, não de um modelo padrão do fornecedor.</p>
+<h2 id="como-identificar-a-mesma-pessoa-nos-dois-sistemas">Como identificar a mesma pessoa nos dois sistemas</h2>
+<p>Este é o ponto que costuma ficar sem responsável. Use o celular padronizado para buscar o cliente e o identificador do CRM como referência definitiva. Cada mensagem recebida dispara uma busca pelo número, e a criação só acontece quando nada é encontrado. Se houver mais de um resultado, o caso segue para análise humana.</p>
+<p>No WhatsApp, o número chega praticamente cru, com apenas dígitos e o código do país. No CRM, o mesmo número pode aparecer com parênteses, traço, sem o código 55 ou sem o nono dígito, porque alguém o digitou à mão anos atrás.</p>
+<ul>
+<li><strong>Padronize antes de comparar:</strong> elimine máscara, espaços e símbolos, e salve sempre no mesmo formato, com país e DDD. Aplique a regra nos dois sistemas, incluindo a base antiga do CRM.</li>
+<li><strong>Consulte antes de criar:</strong> a integração pesquisa no CRM pelo número padronizado e só cria contato quando a pesquisa retorna vazia. Atualizar o registro existente é o caminho normal; criar é a exceção.</li>
+<li><strong>Registre o vínculo:</strong> ao localizar o cliente, salve o ID do CRM na plataforma e o ID da plataforma no CRM. A partir da segunda conversa, nem é preciso repetir a pesquisa.</li>
+<li><strong>Encaminhe a dúvida a uma pessoa:</strong> um telefone usado por vários clientes, como o ramal da recepção de uma clínica, não deve disparar fusão automática de cadastros.</li>
+</ul>
+<p>O número não identifica a pessoa. Ele muda de titular quando alguém troca de linha, e uma linha antiga pode ser reatribuída. Sem cuidado, a integração acaba misturando duas histórias. Por isso, a referência definitiva fica no CRM, e o telefone só serve para localizar o cadastro.</p>
+<h2 id="os-erros-que-duplicam-cadastro">Os erros que duplicam cadastro</h2>
+<p>O equívoco mais frequente é gerar um contato novo para cada mensagem, sem consultar antes o número padronizado. Somado às reentregas do webhook, esse padrão pode criar três cadastros para o mesmo cliente em poucos dias, cada um com parte do histórico.</p>
+<p>Duplicatas também distorcem a leitura dos resultados. O pipeline aparece inflado, a conversão cai artificialmente e a meta de prospecção parece cumprida quando, na prática, apenas se abriram cards repetidos.</p>
+<ul>
+<li><strong>Criar sem buscar:</strong> o contato é gerado no evento de mensagem recebida, sem consulta prévia. Costuma ser a principal origem de duplicatas no primeiro mês.</li>
+<li><strong>Processar o mesmo aviso duas vezes:</strong> sem registrar o ID de cada mensagem já recebida, uma reentrega parece um evento novo. Ao reconhecer um ID já salvo, descarte o aviso.</li>
+<li><strong>Números em formatos diferentes:</strong> a base antiga guarda o celular com máscara, enquanto o WhatsApp envia somente dígitos. Sem padronizar os dois lados, a busca falha e outro cadastro é criado.</li>
+</ul>
+<p>Antes de ligar a integração, faça uma deduplicação da base atual. Proteger a entrada não resolve quando o interior já está cheio de cópias.</p>
+<h2 id="cuidados-de-lgpd-ao-levar-conversas-para-o-crm">Cuidados de LGPD ao levar conversas para o CRM</h2>
+<p>A Lei Geral de Proteção de Dados (Lei 13.709/2018) não impede integrações. O que ela exige é consistência entre o que é coletado, a finalidade de uso e quem tem acesso. Essas exigências alcançam qualquer organização que trate dados pessoais no país, independentemente do setor.</p>
+<ul>
+<li><strong>Finalidade e necessidade:</strong> pelo artigo 6º, o tratamento precisa ter propósito comunicado ao titular e se limitar ao mínimo indispensável, conforme o inciso III. Se o vendedor não consulta o histórico integral, esse histórico não deve seguir para o CRM.</li>
+<li><strong>Segurança e controle de acesso:</strong> o artigo 46 exige medidas técnicas e administrativas que barrem acessos indevidos. Na prática, o campo com o resumo deve ficar disponível apenas para quem atende aquela conta.</li>
+<li><strong>Correções e exclusões que se propagam:</strong> o parágrafo 6º do artigo 18 pede que os terceiros que receberam o dado sejam avisados quando houver pedido de retificação, apagamento ou bloqueio, para que também executem a medida. Apagar na plataforma e esquecer o CRM deixa o processo incompleto.</li>
+<li><strong>Dados sensíveis:</strong> informações de saúde, genéticas, biométricas e de convicção religiosa constam do artigo 5º, e o artigo 11 limita as hipóteses para tratá-las. Uma clínica que conecta o atendimento ao CRM deve definir, campo a campo, o que pode ser enviado.</li>
+</ul>
+<p>Crie um registro escrito com o que sai da plataforma, o destino, o prazo de guarda e quem pode consultar. Esse documento serve de respaldo em eventual auditoria e de guia para a configuração. Finalize-o antes de ativar o primeiro aviso.</p>
+<h2 id="sete-etapas-para-integrar-whatsapp-e-crm-sem-criar-duplicatas">Sete etapas para integrar WhatsApp e CRM sem criar duplicatas</h2>
+<p>Comece mapeando os campos e finalize com um mês de acompanhamento de duplicatas. Pelo caminho, passe pela limpeza da base, pela regra de identidade, pela seleção dos eventos, pelo controle de avisos repetidos e por um piloto reduzido antes de liberar a operação inteira.</p>
+<ol>
+<li><strong>Faça o levantamento dos campos nos dois sistemas.</strong> Liste o que o CRM já guarda e o que a plataforma de WhatsApp produz. Selecione apenas os cinco blocos previstos e exclua o restante de forma intencional.</li>
+<li><strong>Higienize o CRM.</strong> Padronize os números e una os cadastros repetidos já existentes. Conectar uma base desorganizada só amplia o problema.</li>
+<li><strong>Documente a regra de identidade.</strong> Estabeleça a chave de pesquisa, a referência definitiva e quem decide quando um número corresponde a mais de um cliente. Sem alguém para resolver as dúvidas, o sistema decidirá sozinho, e pode errar.</li>
+<li><strong>Defina quais eventos geram registro.</strong> Encerramento de conversa, troca de etapa e mudança de responsável costumam bastar. Mensagens individuais, em geral, não devem gerar registro.</li>
+<li><strong>Controle os avisos repetidos.</strong> Guarde o ID de cada evento recebido e descarte os que já foram processados.</li>
+<li><strong>Faça um piloto com uma única fila.</strong> Conecte um time pequeno por duas semanas e confronte os contatos criados com as conversas novas de fato. Uma diferença expressiva aponta falha na regra de busca.</li>
+<li><strong>Monitore duplicatas semanalmente.</strong> Conte quantos contatos novos compartilham um celular já cadastrado. A meta é levar esse número a quase zero e mantê-lo ali.</li>
+</ol>
+<p>Se o número de duplicatas não cair após o piloto, a causa está na regra, não na ferramenta. Corrija antes de estender o uso a toda a equipe.</p>
+<h2 id="responsavel-e-rotina-depois-da-integracao">Responsável e rotina depois da integração</h2>
+<p>Sem um dono, a integração vira um assunto técnico que ninguém acompanha. Indique um responsável pelo processo, normalmente o gestor comercial ou de atendimento, e um responsável técnico pela conexão. Ambos devem seguir uma rotina mensal:</p>
+<ul>
+<li>Analisar as duplicatas da semana e ajustar a regra de busca sempre que o indicador subir.</li>
+<li>Checar se os campos sincronizados seguem os mesmos, barrando a entrada de campos novos sem decisão formal.</li>
+<li>Confirmar que pedidos de correção e exclusão feitos pelo cliente chegaram aos dois sistemas.</li>
+<li>Comparar as etapas do funil com o que aconteceu nas conversas e corrigir as divergências.</li>
+</ul>
+<h2 id="metricas-para-acompanhar-a-integracao">Métricas para acompanhar a integração</h2>
+<p>Monitore quatro indicadores. Eles revelam se a integração melhora a operação ou apenas acrescenta uma camada extra.</p>
+<figure><div class="tab"><table>
+<thead>
+<tr><th>Métrica</th><th>Como calcular</th><th>Sinal de alerta</th></tr>
+</thead>
+<tbody>
+<tr><td>Duplicatas por semana</td><td>Contatos novos com celular igual ao de um cadastro existente</td><td>Qualquer alta sem explicação</td></tr>
+<tr><td>Contatos criados por conversa nova</td><td>Contatos criados divididos pelas conversas novas</td><td>Resultado acima de 1 indica criação sem consulta prévia</td></tr>
+<tr><td>Conversas sem dono no CRM</td><td>Oportunidades abertas sem responsável</td><td>Aumento de uma semana para outra</td></tr>
+<tr><td>Intervalo entre o fim da conversa e o registro</td><td>Horas entre o encerramento e a atualização do CRM</td><td>Registros com atraso superior a um dia útil</td></tr>
+</tbody>
+</table></div></figure>
+<p>Os valores de referência vêm da sua operação, medidos antes e depois do piloto. Use-os para orientar a próxima mudança, sem compará-los com empresas de outros setores.</p>
+<h2 id="checklist-antes-de-ligar-a-integracao">Checklist antes de ligar a integração</h2>
+<ul>
+<li>Cinco blocos definidos e o restante excluído de maneira explícita.</li>
+<li>Base do CRM padronizada e sem cadastros repetidos.</li>
+<li>Regra de busca documentada, com referência definitiva no CRM.</li>
+<li>Controle de avisos repetidos em funcionamento.</li>
+<li>Perfis de acesso configurados para conversas e dados do CRM.</li>
+<li>Registro do tratamento de dados elaborado.</li>
+<li>Piloto com uma fila e indicador de duplicatas revisado toda semana.</li>
+</ul>
+<h2 id="perguntas-frequentes">Perguntas frequentes</h2>
+<h3 id="por-onde-comecar-para-nao-duplicar-cliente-na-integracao">Por onde começar para não duplicar cliente na integração?</h3>
+<p>Comece pela busca. Padronize o celular nos dois lados, faça a integração pesquisar pelo número padronizado e permita criar cadastro somente quando a pesquisa não achar ninguém. Guarde o identificador de cada aviso para descartar reenvios, e leve a uma pessoa os números que apontam para vários clientes.</p>
+<h3 id="quais-dados-levar-para-o-crm-nessa-integracao">Quais dados levar para o CRM nessa integração?</h3>
+<p>Os itens essenciais são o contato, o resumo com link, o número de protocolo, a etapa do funil e o responsável. Esse conjunto mostra o relacionamento completo, sem levar mensagens, áudios ou anexos ao CRM.</p>
+<h3 id="qual-a-diferenca-entre-webhook-e-api-na-integracao">Qual a diferença entre webhook e API na integração?</h3>
+<p>Pense no webhook como uma notificação que chega sozinha quando há novidade, por exemplo uma mensagem nova. Já a API é usada pelo sistema quando ele precisa buscar ou registrar algo no outro. Em geral, o webhook envia a conversa ao CRM, e a API traz do CRM o que o atendente precisa ver.</p>
+<h3 id="a-api-oficial-do-whatsapp-e-indispensavel-para-essa-integracao">A API oficial do WhatsApp é indispensável para essa integração?</h3>
+<p>Na prática, sim, quando a operação tem equipe e volume. As mensagens entram pela WhatsApp Business Platform, da Meta, e chegam como avisos de webhook, acompanhados do status de cada envio. A plataforma de atendimento lê esses avisos e manda ao CRM apenas o que a regra de sincronização prevê. O guia sobre <a href="/projetiq-site/blog/api-oficial-whatsapp">API oficial do WhatsApp</a> explica a ativação.</p>
+<h3 id="vale-a-pena-enviar-a-conversa-inteira-ao-crm">Vale a pena enviar a conversa inteira ao CRM?</h3>
+<p>Até é possível, mas raramente compensa. Pela LGPD, o artigo 6º pede que o tratamento se limite ao necessário. Para o comercial, costuma bastar um resumo com motivo, resultado e link para o conteúdo integral. A conversa completa fica na plataforma, com perfis de acesso e registro de consultas.</p>
+<h3 id="quais-sinais-mostram-cadastro-repetido-apos-a-integracao">Quais sinais mostram cadastro repetido após a integração?</h3>
+<p>Compare, toda semana, os contatos novos que dividem celular com um cadastro antigo e o total de contatos criados com as conversas novas do período. Se os valores se afastam, a busca não está funcionando, em geral por números sem padrão ou por avisos reenviados que entram duas vezes.</p>
+<h2 id="quer-integrar-o-atendimento-ao-comercial-com-metodo">Quer integrar o atendimento ao comercial com método?</h2>
+<p>A Projetiq ajuda a empresa a desenhar o processo que a integração vai sustentar: quais dados têm peso, quem responde por cada cliente, o que acontece em cada etapa e quais indicadores comprovam que a conexão funciona. A escolha da plataforma e do conector cabe ao cliente, e a Projetiq participa da comparação entre fornecedores. Para começar, <a href="/projetiq-site/contato">fale com a Projetiq</a> ou conheça <a href="/projetiq-site/servicos">nossos serviços</a>. Se ainda estiver avaliando ferramentas de atendimento, leia também <a href="/projetiq-site/blog/comparar-software-atendimento-cliente">como comparar software de atendimento ao cliente</a>.</p>
+
+</div></div></div></article>
+<section class="aLeia faixa"><div class="dentro"><h2>Continue por aqui</h2><ul class="bLista"><li><h3><a href="/projetiq-site/blog/integrar-whatsapp-ferramentas-gestao-projetos">Como integrar WhatsApp com ferramentas de gestão de projetos</a></h3><p>Integrar WhatsApp com gestão de projetos exige mais que tecnologia: são regras claras, padrões de mensagem e um piloto curto. Veja como fazer na prática.</p><small>6 min de leitura</small></li><li><h3><a href="/projetiq-site/blog/como-integrar-whatsapp-com-ferramentas-de-gestao-de-projetos">Como integrar WhatsApp com ferramentas de gestão de projetos</a></h3><p>Você corre entre a reunião que parece não terminar, a planilha que fica para depois, e o celular que não para de apitar com mensagens da equipe. No WhatsApp aparecem decisões rápidas, mas parecem nascer e morrer no chat. Depois, quando você precisa de um ajuste ou de um prazo, tudo some na conversa: “eu…</p><small>6 min de leitura</small></li><li><h3><a href="/projetiq-site/blog/crm-simples-notion">Como montar um CRM simples no Notion</a></h3><p>Veja como montar um CRM simples no Notion com banco de leads, pipeline por etapas e próximos passos com prazos. Sem complicar e sem planilha solta.</p><small>6 min de leitura</small></li><li><h3><a href="/projetiq-site/blog/projeto-crm-mais-processo-que-tecnologia">Por que projeto de CRM é mais sobre processo do que sobre tecnologia</a></h3><p>Seu CRM não vai resolver nada se a operação não estiver desenhada. Entenda por que o projeto de CRM começa pelo processo, com um caso real e um checklist prático para alinhar time e ferramenta.</p><small>8 min de leitura</small></li></ul></div></section>
+<section class="bFim cor faixa"><div class="dentro">
+  <h2>Onde está o nó da sua operação?</h2>
+  <div><p>São nove perguntas sobre o dia a dia da empresa. No fim, você vê qual nó está mais apertado e por onde começar.</p>
+  <div class="acoes"><a class="botao" href="/projetiq-site/#diagnostico">Descobrir onde está o meu nó</a><a class="elo" href="https://wa.me/551151928178?text=Oi!%20Vi%20o%20site%20da%20ProjetIQ%20e%20quero%20conversar%20sobre%20a%20minha%20opera%C3%A7%C3%A3o." target="_blank" rel="noopener">Conversar no WhatsApp</a></div></div>
+</div></section>
+</main>
+<footer class="faixa escuro"><div class="dentro">
+  <svg class="logo" viewBox="0 0 1000 246" aria-hidden="true"><use href="/projetiq-site/blog-dores/logo.svg#l"/></svg>
+  <ul>
+    <li><a href="/projetiq-site/sobre">Sobre</a></li>
+    <li><a href="/projetiq-site/servicos">Serviços</a></li>
+    <li><a href="/projetiq-site/metodologia">Metodologia</a></li>
+    <li><a href="/projetiq-site/blog">Blog</a></li>
+    <li><a href="/projetiq-site/contato">Contato</a></li>
+    
+    <li><a href="tel:+551151928178">+55 11 5192-8178</a></li>
+    <li><a href="mailto:contato.projetiq@gmail.com">contato.projetiq@gmail.com</a></li>
+    <li><a href="https://www.linkedin.com/company/projetiq/" target="_blank" rel="noopener">LinkedIn</a></li>
+    <li><a href="https://www.instagram.com/projetiq/" target="_blank" rel="noopener">Instagram</a></li>
+    <li><a href="/projetiq-site/politica-de-privacidade">Privacidade</a></li>
+    <li><a href="/projetiq-site/termos-de-uso">Termos de uso</a></li>
+  </ul>
+</div></footer>
+<script src="/projetiq-site/blog-dores/blog.js"></script>
+</body>
+</html>

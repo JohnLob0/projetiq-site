@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Como usar automação para reduzir trabalho manual na operação | ProjetIQ</title>
+<link rel="icon" href="/projetiq-site/favicon.ico" sizes="any">
+<link rel="icon" href="/projetiq-site/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/projetiq-site/apple-icon.png">
+<meta name="description" content="Diga adeus ao copiar e colar: aprenda a desenhar um fluxo com evento, regra, ação e exceções para automatizar o que realmente reduz trabalho manual.">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="ProjetIQ">
+<meta property="og:title" content="Como usar automação para reduzir trabalho manual na operação | ProjetIQ">
+<meta property="og:description" content="Diga adeus ao copiar e colar: aprenda a desenhar um fluxo com evento, regra, ação e exceções para automatizar o que realmente reduz trabalho manual.">
+<meta property="og:url" content="https://www.projetiq.com.br/blog/automacao-reduzir-trabalho-manual-operacao">
+<meta property="og:image" content="https://cms.projetiq.com.br/wp-content/uploads/2026/04/c2dyr5fhgpq-1024x682.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="682">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-07-10T10:45:41Z">
+<meta property="article:modified_time" content="2026-07-10T10:45:41Z">
+<meta name="theme-color" content="#F4EFE6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reenie+Beanie&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reenie+Beanie&display=swap"></noscript>
+<link rel="stylesheet" href="/projetiq-site/blog-dores/estilo.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.projetiq.com.br/#organization", "name": "ProjetIQ", "url": "https://www.projetiq.com.br", "logo": {"@type": "ImageObject", "url": "https://www.projetiq.com.br/projetiq-logo-horizontal.png"}, "telephone": "+55 11 5192-8178", "email": "contato.projetiq@gmail.com", "sameAs": ["https://www.linkedin.com/company/projetiq/", "https://www.instagram.com/projetiq/"]}, {"@type": "BlogPosting", "@id": "https://www.projetiq.com.br/blog/automacao-reduzir-trabalho-manual-operacao#artigo", "mainEntityOfPage": "https://www.projetiq.com.br/blog/automacao-reduzir-trabalho-manual-operacao", "headline": "Como usar automação para reduzir trabalho manual na operação", "description": "Diga adeus ao copiar e colar: aprenda a desenhar um fluxo com evento, regra, ação e exceções para automatizar o que realmente reduz trabalho manual.", "datePublished": "2026-07-10T10:45:41Z", "dateModified": "2026-07-10T10:45:41Z", "inLanguage": "pt-BR", "wordCount": 1552, "author": {"@id": "https://www.projetiq.com.br/#organization"}, "publisher": {"@id": "https://www.projetiq.com.br/#organization"}, "image": "https://cms.projetiq.com.br/wp-content/uploads/2026/04/c2dyr5fhgpq-1024x682.jpg"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://www.projetiq.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.projetiq.com.br/blog"}, {"@type": "ListItem", "position": 3, "name": "Como usar automação para reduzir trabalho manual na operação", "item": "https://www.projetiq.com.br/blog/automacao-reduzir-trabalho-manual-operacao"}]}]}</script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+<header class="topo faixa">
+  <a href="/projetiq-site/" aria-label="ProjetIQ, início"><svg class="logo" viewBox="0 0 1000 246" aria-hidden="true"><use href="/projetiq-site/blog-dores/logo.svg#l"/></svg></a>
+  <nav aria-label="Principal"><a href="/projetiq-site/#nos">Os nós</a><a href="/projetiq-site/#metodo">Como funciona</a><a href="/projetiq-site/#quem">Quem cuida</a><a href="/projetiq-site/#duvidas">Dúvidas</a><a href="/projetiq-site/blog">Blog</a><a class="botao" href="/projetiq-site/#conversa">Conversar</a></nav>
+</header>
+<main id="conteudo">
+<article class="artigo faixa"><div class="dentro">
+<nav class="trilha" aria-label="Você está em"><ol><li><a href="/projetiq-site/">Início</a></li><li><a href="/projetiq-site/blog">Blog</a></li></ol></nav>
+<header class="aTopo"><h1>Como usar automação para reduzir trabalho manual na operação</h1><p class="bMeta">Equipe ProjetIQ, <time datetime="2026-07-10">10 de julho de 2026</time>. 8 min de leitura.</p></header>
+<div class="aCorpo">
+<aside class="aLado"><div><svg class="fio" data-forma="bastao" data-modo="leitura" aria-hidden="true"><path/><path/></svg><nav aria-label="Neste artigo"><strong>Neste artigo</strong><ul><li><a href="#automacao-para-reduzir-trabalho-manual-na-operacao-onde-o-manual-costuma-nascer">Automação para reduzir trabalho manual na operação: onde o manual costuma nascer</a></li><li><a href="#escolha-o-primeiro-caso-com-criterios-de-sucesso-sem-achismo">Escolha o primeiro caso com critérios de sucesso (sem achismo)</a></li><li><a href="#exemplo-real-de-fluxo-formulario-roteamento-crm-mensagem">Exemplo real de fluxo: formulário → roteamento → CRM → mensagem</a></li><li><a href="#modelagem-do-fluxo-evento-regra-acao-e-excecoes">Modelagem do fluxo: evento, regra, ação (e exceções)</a></li><li><a href="#que-ferramentas-usar-do-simples-ao-robusto-sem-complicar">Que ferramentas usar: do simples ao robusto (sem complicar)</a></li><li><a href="#dados-e-governanca-como-evitar-lixo-entrando-na-automacao">Dados e governança: como evitar “lixo entrando na automação”</a></li><li><a href="#riscos-e-limites-o-que-evitar-no-comeco">Riscos e limites: o que evitar no começo</a></li><li><a href="#rotina-de-acompanhamento-como-garantir-que-a-automacao-nao-fica-invisivel">Rotina de acompanhamento: como garantir que a automação não fica invisível</a></li><li><a href="#piloto-de-2-a-4-semanas-como-montar-e-decidir-o-proximo-passo">Piloto de 2 a 4 semanas: como montar e decidir o próximo passo</a></li><li><a href="#exemplos-por-area-para-reduzir-trabalho-manual-na-operacao">Exemplos por área para reduzir trabalho manual na operação</a></li><li><a href="#checklist-final-antes-de-automatizar">Checklist final antes de automatizar</a></li><li><a href="#proximo-passo-escolha-o-seu-processo-chato-e-desenhe-o-fluxo">Próximo passo: escolha o seu processo “chato” e desenhe o fluxo</a></li></ul></nav></div></aside>
+<div class="texto" id="texto">
+<figure class="capa"><img src="https://cms.projetiq.com.br/wp-content/uploads/2026/04/c2dyr5fhgpq-1024x682.jpg" alt="worm view photo of buildings under cloudy sky" width="1024" height="682" decoding="async" fetchpriority="high"></figure>
+<p>Se você perde 30 minutos por dia só para atualizar status em planilhas e mandar “qual o andamento?” no WhatsApp, a automação certa já começa aí. O objetivo é simples: tirar o time do copiar e colar e deixar o sistema fazer o registro e a comunicação com consistência.</p>
+<p>Neste artigo, você vai montar um fluxo de automação com entradas, regras, saídas e exceções. Também vai saber como medir o ganho no piloto e como evitar que dados ruins e permissões inexistentes virem mais um problema.</p>
+<h2 id="automacao-para-reduzir-trabalho-manual-na-operacao-onde-o-manual-costuma-nascer">Automação para reduzir trabalho manual na operação: onde o manual costuma nascer</h2>
+<p>Procure tarefas que repetem sempre do mesmo jeito, com regras que você consegue explicar em uma frase. Em geral, o manual aparece em três pontos:</p>
+<ul>
+<li><strong>Entrada despadronizada</strong>: pedidos chegam por e-mail, formulário e WhatsApp, mas ninguém registra tudo do mesmo jeito.</li>
+<li><strong>Transbordo de sistema</strong>: alguém pega dados de um lugar e lança em outro para “manter atualizado”.</li>
+<li><strong>Follow-up manual</strong>: cobranças de status, lembretes e checagens viram conversas e mensagens.</li>
+</ul>
+<p>Se o seu processo não tem “evento” e “regra”, a automação vira tentativa e erro. Antes de ferramenta, faça o processo caber em lógica.</p>
+<h2 id="escolha-o-primeiro-caso-com-criterios-de-sucesso-sem-achismo">Escolha o primeiro caso com critérios de sucesso (sem achismo)</h2>
+<p>Para cada processo candidato, defina critérios que você consegue medir. Não precisa ser perfeito no começo, mas precisa ser comparável.</p>
+<h3 id="checklist-rapido-para-selecionar-o-piloto">Checklist rápido para selecionar o piloto</h3>
+<ul>
+<li><strong>Volume</strong>: acontece com frequência suficiente para você ver resultado em 2 a 4 semanas.</li>
+<li><strong>Regra clara</strong>: dá para decidir “se X, então Y” sem interpretação.</li>
+<li><strong>Retrabalho</strong>: existe erro, atraso ou “alguém teve que fazer de novo”.</li>
+<li><strong>Risco controlado</strong>: evita ações irreversíveis (ex.: cancelamentos) no início.</li>
+<li><strong>Dados disponíveis</strong>: você tem os campos necessários para automatizar (ou consegue coletar).</li>
+</ul>
+<p>Defina uma métrica de baseline (o “antes”) e uma meta mínima de melhoria. Exemplos de métricas práticas:</p>
+<ul>
+<li><strong>Tempo por ocorrência</strong>: minutos gastos para registrar e atualizar status.</li>
+<li><strong>Taxa de erro</strong>: quantas ocorrências exigiram correção manual.</li>
+<li><strong>Tempo até primeira ação</strong>: quanto demora para o processo sair do “chegou” para o “registrado”.</li>
+</ul>
+<p>Sem baseline, você só terá opinião. Com baseline, você decide com clareza.</p>
+<h2 id="exemplo-real-de-fluxo-formulario-roteamento-crm-mensagem">Exemplo real de fluxo: formulário → roteamento → CRM → mensagem</h2>
+<p>Vamos colocar um exemplo concreto, no formato que você vai repetir em outros processos.</p>
+<h3 id="processo-solicitacao-comercial-via-formulario">Processo: solicitação comercial via formulário</h3>
+<ul>
+<li><strong>Entrada (evento inicial)</strong>: um formulário “Solicitar proposta” é enviado.</li>
+<li><strong>Regra de roteamento</strong>: se o campo “Segmento” for “Indústria”, atribuir para o vendedor A; se for “Serviços”, atribuir para o vendedor B.</li>
+<li><strong>Regra de qualificação</strong>: se “Tamanho da empresa” estiver vazio, criar uma tarefa para o time de vendas solicitar a informação.</li>
+<li><strong>Saídas (onde registrar)</strong>:
+<ul>
+<li>criar/atualizar o lead no <strong>CRM</strong> com os campos do formulário;</li>
+<li>registrar o <strong>histórico</strong> (data/hora, origem e responsável atribuído);</li>
+<li>enviar uma mensagem automática para o responsável no <strong>canal interno</strong> (ex.: e-mail corporativo ou ferramenta de tickets) com o resumo da solicitação.</li>
+</ul>
+</li>
+<li><strong>Etapas humanas</strong>: negociação e proposta continuam com pessoas.</li>
+<li><strong>Tratamento de exceções</strong>:
+<ul>
+<li>se houver duplicidade de e-mail no CRM, anexar como “nova solicitação” ao lead existente;</li>
+<li>se algum campo obrigatório estiver ausente, marcar como “pendente de dados” e não avançar o roteamento.</li>
+</ul>
+</li>
+</ul>
+<p>Repare no ponto-chave: a automação não “chuta”. Ela registra, decide e encaminha com base em campos e regras. O que foge disso vira exceção, não bagunça.</p>
+<h2 id="modelagem-do-fluxo-evento-regra-acao-e-excecoes">Modelagem do fluxo: evento, regra, ação (e exceções)</h2>
+<p>Antes de implementar, desenhe o processo em passos. Você pode usar um fluxograma simples ou uma lista numerada, mas precisa ficar claro:</p>
+<ul>
+<li><strong>O que dispara</strong> (evento).</li>
+<li><strong>Quais campos são obrigatórios</strong> para seguir.</li>
+<li><strong>Como decide</strong> (regras e tabelas de decisão).</li>
+<li><strong>O que registra</strong> (saídas em sistemas).</li>
+<li><strong>O que fazer quando falha</strong> (exceções).</li>
+</ul>
+<p>Uma forma prática de escrever regras é criar uma “tabela de decisão”:</p>
+<ul>
+<li>Se <strong>Segmento = Indústria</strong> e <strong>UF = SP</strong>, então atribuir ao vendedor A.</li>
+<li>Se <strong>Segmento = Serviços</strong>, então atribuir ao vendedor B.</li>
+<li>Se <strong>Campos obrigatórios vazios</strong>, então criar tarefa “Solicitar dados”.</li>
+</ul>
+<p>Isso reduz interpretações. Interpretação é onde automação quebra.</p>
+<h2 id="que-ferramentas-usar-do-simples-ao-robusto-sem-complicar">Que ferramentas usar: do simples ao robusto (sem complicar)</h2>
+<p>Você não precisa começar com “tudo na nuvem” ou com programação. A escolha depende de integração, volume e governança.</p>
+<h3 id="opcoes-comuns-e-quando-fazem-sentido">Opções comuns e quando fazem sentido</h3>
+<ul>
+<li><strong>Zapier / Make / n8n</strong>: bons para integrações rápidas entre formulários, CRM, e-mail e planilhas. Úteis quando você consegue mapear campos e regras sem lógica muito complexa.</li>
+<li><strong>Power Automate</strong>: costuma encaixar bem em ambientes Microsoft e automações com conectores do ecossistema.</li>
+<li><strong>Integrações via API</strong>: melhores quando você precisa de controle fino, tratamento de erro e segurança mais rigorosa entre sistemas.</li>
+<li><strong>Scripts/rotinas internas</strong>: podem ser úteis para rotinas específicas, mas exigem disciplina de manutenção, logs e versionamento.</li>
+</ul>
+<p>Se você não tem certeza, comece com a opção que entrega o fluxo com rastreio e controle. Ferramenta “poderosa” sem governança só aumenta o risco.</p>
+<h2 id="dados-e-governanca-como-evitar-lixo-entrando-na-automacao">Dados e governança: como evitar “lixo entrando na automação”</h2>
+<p>Automação só fica confiável quando os dados entram limpos e consistentes. Caso contrário, você só vai acelerar o erro.</p>
+<h3 id="regras-de-ouro-para-qualidade-de-dados">Regras de ouro para qualidade de dados</h3>
+<ul>
+<li><strong>Campos obrigatórios</strong>: defina quais são necessários para cada etapa. Se faltar, trate como exceção.</li>
+<li><strong>Padronização</strong>: padronize formato de e-mail, telefone, UF e nomes de campos no formulário e em integrações.</li>
+<li><strong>Deduplicação</strong>: crie regra para evitar criar leads duplicados (por exemplo, por e-mail).</li>
+<li><strong>Versionamento de regras</strong>: quando mudar regra, registre a data e o que mudou. Não “altere e pronto”.</li>
+<li><strong>Logs e trilha</strong>: registre o que a automação fez (entrada, regra aplicada, saída, status).</li>
+</ul>
+<p>Em comunicações como e-mail e WhatsApp, você também precisa respeitar as regras internas de permissão e consentimento aplicáveis ao seu negócio. Se você não tem certeza do que pode enviar e para quem, trate isso como requisito do piloto, não como detalhe.</p>
+<h2 id="riscos-e-limites-o-que-evitar-no-comeco">Riscos e limites: o que evitar no começo</h2>
+<p>Para reduzir trabalho manual, comece onde o impacto é reversível e o erro é detectável.</p>
+<ul>
+<li><strong>Evite ações irreversíveis</strong> no piloto (cancelar pedidos, alterar valores, excluir registros).</li>
+<li><strong>Trate falhas com fallback</strong>: se a integração falhar, crie tarefa para alguém revisar, em vez de “sumir”.</li>
+<li><strong>Permissões claras</strong>: quem pode alterar regras e quem pode ver logs.</li>
+</ul>
+<p>O objetivo é o time confiar no sistema. Confiança nasce de controle, não de promessas.</p>
+<h2 id="rotina-de-acompanhamento-como-garantir-que-a-automacao-nao-fica-invisivel">Rotina de acompanhamento: como garantir que a automação não fica invisível</h2>
+<p>Uma automação que “roda” sem supervisão vira risco. Você não precisa de burocracia, mas precisa de um ciclo de verificação.</p>
+<h3 id="ciclo-simples-de-4-pontos">Ciclo simples de 4 pontos</h3>
+<ol>
+<li><strong>Checklist na primeira semana</strong>: entradas chegam, regras aplicam, saídas aparecem.</li>
+<li><strong>Revisão de exceções</strong>: quantas falharam e por qual motivo (dados faltando, duplicidade, integração fora).</li>
+<li><strong>Ajustes de regra</strong>: ajuste o que está travando sem mexer no que já está estável.</li>
+<li><strong>Relato rápido</strong>: o que melhorou, o que ainda trava e o que você vai ajustar na próxima iteração.</li>
+</ol>
+<p>Isso evita o cenário clássico: “o sistema está rodando”, mas o problema original continua igual.</p>
+<h2 id="piloto-de-2-a-4-semanas-como-montar-e-decidir-o-proximo-passo">Piloto de 2 a 4 semanas: como montar e decidir o próximo passo</h2>
+<p>Automação é gestão de mudança. O piloto reduz risco e evita que você crie uma “obra” que ninguém usa.</p>
+<h3 id="entregaveis-do-piloto">Entregáveis do piloto</h3>
+<ul>
+<li><strong>Documento do fluxo</strong> (evento → regra → ação → exceções).</li>
+<li><strong>Matriz de regras</strong> (tabela de decisão com campos e resultados).</li>
+<li><strong>Plano de teste</strong>: casos de sucesso e casos de borda (campos vazios, duplicidade, falha de integração).</li>
+<li><strong>Critério de sucesso</strong>: métrica e meta mínima para decidir escalar, ajustar ou pausar.</li>
+<li><strong>Plano de retorno</strong>: o que fazer se a automação falhar (quem revisa, onde registrar, como corrigir).</li>
+</ul>
+<p>No fim, você não “sente” se funcionou. Você compara baseline e resultado do piloto.</p>
+<h2 id="exemplos-por-area-para-reduzir-trabalho-manual-na-operacao">Exemplos por área para reduzir trabalho manual na operação</h2>
+<h3 id="vendas">Vendas</h3>
+<ul>
+<li>Formulário de lead → roteamento no CRM → tarefa para follow-up.</li>
+<li>Atualização de status de oportunidade → notificação interna ao responsável.</li>
+</ul>
+<h3 id="suporte">Suporte</h3>
+<ul>
+<li>E-mail de cliente → criação de ticket → categorização por assunto → prioridade.</li>
+<li>Ticket resolvido → atualização automática do status e solicitação de feedback (se aplicável).</li>
+</ul>
+<h3 id="operacoes">Operações</h3>
+<ul>
+<li>Solicitação interna → checklist de dados obrigatórios → encaminhamento para execução.</li>
+<li>Etapa concluída → registro de histórico e atualização de cronograma.</li>
+</ul>
+<h3 id="financeiro">Financeiro</h3>
+<ul>
+<li>Conferência de dados de cobrança → validação de campos obrigatórios antes de seguir.</li>
+<li>Recebimento registrado em sistema → aviso para responsável revisar e dar sequência.</li>
+</ul>
+<p>Em financeiro, comece com automações de registro e validação. Ações sensíveis exigem mais controle.</p>
+<h2 id="checklist-final-antes-de-automatizar">Checklist final antes de automatizar</h2>
+<ul>
+<li>Consigo descrever o processo como <strong>evento</strong> → <strong>regra</strong> → <strong>ação</strong>.</li>
+<li>Se algum campo obrigatório faltar, existe uma <strong>exceção</strong> definida.</li>
+<li>Há <strong>saídas</strong> claras (onde registra e o que muda em cada sistema).</li>
+<li>Existe <strong>deduplicação</strong> e padronização de campos para reduzir erro.</li>
+<li>Tenho <strong>logs</strong> e consigo rastrear o que a automação fez.</li>
+<li>Definimos <strong>métrica e baseline</strong> para comparar antes e depois.</li>
+<li>O piloto tem <strong>plano de retorno</strong> e um responsável por revisão.</li>
+</ul>
+<h2 id="proximo-passo-escolha-o-seu-processo-chato-e-desenhe-o-fluxo">Próximo passo: escolha o seu processo “chato” e desenhe o fluxo</h2>
+<p>Pegue as 5 tarefas manuais que mais roubam tempo hoje. Para cada uma, responda: qual é o evento inicial (o que dispara), quais campos entram, qual regra decide e qual saída precisa ser registrada.</p>
+<p>Se você me disser qual é o seu processo mais “chato” e onde ele começa (e-mail, formulário, WhatsApp, sistema ou planilha), eu te ajudo a transformar isso em um fluxo de automação com regras, exceções e critérios de sucesso para o piloto.</p>
+
+</div></div></div></article>
+<section class="aLeia faixa"><div class="dentro"><h2>Continue por aqui</h2><ul class="bLista"><li><h3><a href="/projetiq-site/blog/notion-manual-operacoes-empresa">Como usar o Notion para criar um manual de operações da empresa</a></h3><p>Monte um manual de operações no Notion com estrutura, templates e rotina de atualização. Plano de 1 semana para colocar em prática.</p><small>7 min de leitura</small></li><li><h3><a href="/projetiq-site/blog/como-usar-o-notion-para-criar-um-manual-de-operacoes-da-empresa">Como usar o Notion para criar um manual de operações da empresa</a></h3><p>Você acorda no meio da correria: cliente cobrando prazo, operação rodando no limite, cada minuto parece caro demais. A reunião das 9h vira novela: muita fala, pouca decisão. A tarefa aparece no WhatsApp, alguém promete resolver e some no meio do caminho. A planilha fica para trás, as informações se perdem entre e-mails, mensagens e…</p><small>7 min de leitura</small></li><li><h3><a href="/projetiq-site/blog/comunicacao-nao-violenta-ambiente-trabalho-como-usar">Comunicação não violenta no trabalho: como usar na prática</a></h3><p>Um método curto para cobrar, dar feedback e destravar reunião sem transformar conversa em briga. Com exemplos prontos para usar hoje.</p><small>6 min de leitura</small></li><li><h3><a href="/projetiq-site/blog/como-reduzir-dependencia-mensagens-soltass-logistica">Como reduzir dependência de mensagens soltas na operação logística</a></h3><p>Mensagens soltas na logística geram retrabalho e atrasos. Veja como criar um fluxo com registro, responsável e prazo para reduzir a dependência de WhatsApp e e-mails.</p><small>7 min de leitura</small></li></ul></div></section>
+<section class="bFim cor faixa"><div class="dentro">
+  <h2>Onde está o nó da sua operação?</h2>
+  <div><p>São nove perguntas sobre o dia a dia da empresa. No fim, você vê qual nó está mais apertado e por onde começar.</p>
+  <div class="acoes"><a class="botao" href="/projetiq-site/#diagnostico">Descobrir onde está o meu nó</a><a class="elo" href="https://wa.me/551151928178?text=Oi!%20Vi%20o%20site%20da%20ProjetIQ%20e%20quero%20conversar%20sobre%20a%20minha%20opera%C3%A7%C3%A3o." target="_blank" rel="noopener">Conversar no WhatsApp</a></div></div>
+</div></section>
+</main>
+<footer class="faixa escuro"><div class="dentro">
+  <svg class="logo" viewBox="0 0 1000 246" aria-hidden="true"><use href="/projetiq-site/blog-dores/logo.svg#l"/></svg>
+  <ul>
+    <li><a href="/projetiq-site/sobre">Sobre</a></li>
+    <li><a href="/projetiq-site/servicos">Serviços</a></li>
+    <li><a href="/projetiq-site/metodologia">Metodologia</a></li>
+    <li><a href="/projetiq-site/blog">Blog</a></li>
+    <li><a href="/projetiq-site/contato">Contato</a></li>
+    
+    <li><a href="tel:+551151928178">+55 11 5192-8178</a></li>
+    <li><a href="mailto:contato.projetiq@gmail.com">contato.projetiq@gmail.com</a></li>
+    <li><a href="https://www.linkedin.com/company/projetiq/" target="_blank" rel="noopener">LinkedIn</a></li>
+    <li><a href="https://www.instagram.com/projetiq/" target="_blank" rel="noopener">Instagram</a></li>
+    <li><a href="/projetiq-site/politica-de-privacidade">Privacidade</a></li>
+    <li><a href="/projetiq-site/termos-de-uso">Termos de uso</a></li>
+  </ul>
+</div></footer>
+<script src="/projetiq-site/blog-dores/blog.js"></script>
+</body>
+</html>
