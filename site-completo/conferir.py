@@ -27,11 +27,13 @@ for k, v in P.items():
         if not alvo: erros["quebrado " + u] += 1
         elif s.fragment and alvo.endswith(".html") and s.fragment not in ids[alvo] and s.fragment not in ("diagnostico", "conversa"): erros[f"âncora {u}"] += 1
     titulos[re.search(r"<title>(.*?)</title>", v)[1]] += 1
+    topo = v[v.index('<nav aria-label="Principal">'):]; topo = topo[:topo.index("</nav>")]
+    if any(f'href="{pre}{u}"' not in topo for u in ("sobre", "servicos", "metodologia", "blog")) or "Conversar" not in topo: erros["menu do topo " + k] += 1
     if v.count("<h1") != 1 and k != "index.html": erros["h1 != 1: " + k] += 1
     dup = [i for i, c in Counter(re.findall(r'\sid="([^"]+)"', corpo)).items() if c > 1]
     if dup: erros[f"id repetido {k} {dup[:3]}"] += 1
     if modo == "teste" and ("noindex,nofollow" not in v or "googletagmanager" in v): erros["teste exposto " + k] += 1
-    if modo == "oficial" and ("GTM-T8BT32NW" not in v or 'rel="canonical"' not in v or ("noindex" in v and k not in ("404.html", "obrigado.html"))): erros["oficial sem etiqueta " + k] += 1
+    if modo == "oficial" and ("GTM-T8BT32NW" not in v or "event:'whatsapp_click'" not in v or (k == "index.html" and "event:'lead_captured'" not in v) or 'rel="canonical"' not in v or ("noindex" in v and k not in ("404.html", "obrigado.html"))): erros["oficial sem etiqueta " + k] += 1
     for j in re.findall(r'ld\+json">(.*?)</script>', v, re.S): json.loads(j)
 antigos = [urlsplit(x).path.strip("/") for x in Path(sys.argv[-1] if sys.argv[-1].endswith(".xml") else "sitemap-antigo.xml").read_text(encoding="utf-8").split("<loc>")[1:] for x in [x.split("</loc>")[0]]]
 falta = [a for a in antigos if not acha(a)]

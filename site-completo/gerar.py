@@ -340,14 +340,36 @@ casa, n = re.subn(r'<meta name="robots"[^>]*>', lambda _: cab, casa); assert n =
 
 # ---------- acabamento em todas as páginas ----------
 MEDICAO = """<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-T8BT32NW');</script>\n"""
+# Conversões do Google Ads: o Tag Manager espera estes dois eventos (sem dados pessoais).
+CLIQUE_ZAP = """<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a||!/^(wa\\.me|(\\w+\\.)?whatsapp\\.com)$/.test(a.hostname))return;var s=a.closest('section[id],header,footer');(window.dataLayer=window.dataLayer||[]).push({event:'whatsapp_click',location:s?(s.id||s.tagName.toLowerCase()):'page',link_url:a.origin+a.pathname});},true);</script>\n"""
+REGISTROU = "if(!r.ok)throw 0;"
+LEAD = REGISTROU + "if(!window.leadAvisado){window.leadAvisado=1;(window.dataLayer=window.dataLayer||[]).push({event:'lead_captured',form_id:'quiz',transaction_id:Date.now()+'-'+Math.random().toString(16).slice(2),currency:'BRL'});}"
+# Menu do topo, igual em todas as páginas (pedido do João em 02/01/2027).
+MENU = [("sobre", "Sobre"), ("servicos", "Serviços"), ("metodologia", "Metodologia"), ("blog", "Blog")]
+MENU_CSS = (AQUI / "menu.css").read_text(encoding="utf-8")
+with open(SAIDA / "blog-dores" / "estilo.css", "a", encoding="utf-8") as f:
+    f.write("\n" + MENU_CSS)
+
+def com_menu(t, caminho):
+    atual = lambda u: ' aria-current="page"' if caminho == u else ' aria-current="true"' if u == "blog" and caminho.startswith("blog/") else ""
+    links = "".join(f'<a href="/{u}"{atual(u)}>{n}</a>' for u, n in MENU)
+    t, n = re.subn(r'(<nav aria-label="Principal">).*?(<a class="botao"[^>]*>Conversar</a>)\s*</nav>',
+                   lambda m: f'{m[1]}<div class="menu">{links}</div>{m[2]}</nav>', t, count=1, flags=re.S)
+    assert n == 1, caminho
+    if caminho == "index":
+        t = t.replace("</head>", f"<style>{MENU_CSS}</style>\n</head>", 1)
+    return t
+
 paginas = sorted(SAIDA.rglob("*.html"))
 for p in paginas:
     t = p.read_text(encoding="utf-8")
-    t = rodape_completo(t).replace(logo, LOGO)
+    t = com_menu(rodape_completo(t).replace(logo, LOGO), p.relative_to(SAIDA).with_suffix("").as_posix())
     t = t.replace("</title>", "</title>\n" + ICONES, 1)
     t = re.sub(r'<a href="' + re.escape(SITE) + r'(/[^"]*|)"', lambda m: f'<a href="{m[1] or "/"}"', t)
     if MODO == "oficial":
-        t = t.replace("</head>", MEDICAO + "</head>", 1)
+        t = t.replace("</head>", MEDICAO + CLIQUE_ZAP + "</head>", 1)
+        if p == SAIDA / "index.html":
+            assert t.count(REGISTROU) == 1; t = t.replace(REGISTROU, LEAD)
     else:
         t = re.sub(r'<link rel="canonical"[^>]*>\n?', "", t)
         t, n = re.subn(r'<meta name="robots"[^>]*>', '<meta name="robots" content="noindex,nofollow">', t); assert n == 1, p
