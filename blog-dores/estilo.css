@@ -354,3 +354,14 @@ footer .simbolo{fill:#E58A44}
 footer .logo{--simbolo:#E58A44}
 @media(max-width:820px){.acervo .bLista{grid-template-columns:minmax(0,1fr)}.capa img{border-radius:14px}}
 #conta:not(:empty){margin:0 0 28px;font-weight:600}
+
+/* ===== MENU DO TOPO ===== */
+.topo .menu{display:flex;align-items:center;gap:clamp(16px,2.4vw,36px)}
+.topo nav .menu a:not(.botao){display:inline-flex}
+.topo nav a[aria-current]{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px;text-decoration-color:var(--laranja)}
+@media(max-width:760px){
+  html{scroll-padding-top:116px}
+  .topo{flex-wrap:wrap;gap:0 16px;padding-block:10px 2px}
+  .topo nav{display:contents}
+  .topo .menu{order:3;width:100%;justify-content:space-between;gap:8px}
+}
